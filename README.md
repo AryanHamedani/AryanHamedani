@@ -1,85 +1,38 @@
-# Hi there, I'm Aryan Hamedani 👋
+# Aryan Hamedani
 
-<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="240" alt="GIF"/>
+Backend engineer · Tehran, Iran
 
-I am a **Back-End Engineer** at [Dobare](https://dobare.me) (through Idekavan Group) and a Computer Engineering student based in **Tehran, Iran**.
+I'm the **Technical Manager and Backend Developer** at [Idekavan Group](https://idekavan.com), where I lead [Dobare](https://dobare.me) — a multi-tenant customer-loyalty SaaS for Iranian SMBs — and the cross-product messaging service behind it.
 
-My work involves building a **customer loyalty platform** with a robust **RESTful API** and seamless integration with **WordPress** plugins. I have hands-on experience with **microservices**, **event-driven architectures**, and background task processing with **Celery** and message brokers like **RabbitMQ** and **Redis**.
+I refactored a brownfield Django codebase on production into a domain-driven modular monolith, designed a nine-gateway payment subsystem, and led reliability work on the company's Go SMS dispatcher that cut analytic-store query load 85–95%.
 
-I'm proficient in **Python**, **Django**, **Flask**, and **FastAPI**, and enjoy working with **Docker** and **Kubernetes** for containerization and orchestration. I’m comfortable with **PostgreSQL** and **MongoDB** (including NoSQL concepts), and I love exploring new technologies and building scalable solutions.
+### Currently working in
 
----
+Domain-driven Django on Kubernetes · payment infrastructure · Go reliability and observability · agentic engineering with the Claude Agent SDK and MCP.
 
-## 🚀 Skills & Tools
+### Selected open-source
 
-### **Backend & Frameworks**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Django REST Framework](https://img.shields.io/badge/DRF-EE3B2F?style=for-the-badge)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-![Microservices](https://img.shields.io/badge/Microservices-FACC15?style=for-the-badge)
-![REST%20APIs](https://img.shields.io/badge/REST%20APIs-3B2E5A?style=for-the-badge)
+- **[mediana-go-sdk](https://github.com/AryanHamedani/mediana-go-sdk)** — Go SDK for the Mediana SMS provider, extracted from production messaging work.
+- **[cloudflare-worker-webhook-proxy](https://github.com/AryanHamedani/cloudflare-worker-webhook-proxy)** — Lightweight Cloudflare Worker for proxying and forwarding webhooks at the edge.
+- **[Python-Design-Patterns-Examples](https://github.com/AryanHamedani/Python-Design-Patterns-Examples)** — Practical examples of creational, structural, and behavioral patterns in Python.
 
-### **Databases**
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![NoSQL](https://img.shields.io/badge/NoSQL-808080?style=for-the-badge)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-CE3232?style=for-the-badge)
+### Tech I work in
 
-### **Messaging & Task Queues**
-![Celery](https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+| | |
+|---|---|
+| **Languages** | Python · Go · SQL · Bash · JavaScript |
+| **Backend & async** | Django · Django REST Framework · Celery · RabbitMQ · Flask · FastAPI · Kafka |
+| **Data** | PostgreSQL · MongoDB · Redis · ClickHouse |
+| **Infrastructure** | Kubernetes · Docker · GitLab CI/CD · Nginx · Cloudflare |
+| **Observability** | Prometheus · Grafana · Sentry · OpenTelemetry |
 
-### **DevOps & Tools**
-![Docker](https://img.shields.io/badge/Docker-0db7ed?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326ce5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![OpenAPI](https://img.shields.io/badge/OpenAPI-6BA539?style=for-the-badge&logo=swagger&logoColor=white)
+### Reach me
 
-### **Front-End & Additional Tech**
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+[Email](mailto:aryn.hmd@gmail.com) · [LinkedIn](https://linkedin.com/in/aryan-hamedani) · [Resume](https://github.com/AryanHamedani/resume/blob/main/Aryan-Hamedani-Resume.pdf)
 
 ---
 
-## 📫 How to reach me
-
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aryn.hmd@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aryan-hamedani)
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/tentoria)
-
----
-
-## 📊 GitHub Stats
-
-<table>
-  <tr>
-    <!-- Left column: GitHub Stats -->
-    <td>
-      <img 
-        src="https://github-readme-stats.vercel.app/api?username=AryanHamedani&show_icons=true&theme=radical"
-        alt="Aryan's GitHub stats"
-        height="200"
-      />
-    </td>
-    <!-- Right column: Git Pet -->
-    <td align="center">
-      <a href="https://github.com/devxb/gitanimals">
-        <img
-          src="https://render.gitanimals.org/lines/AryanHamedani"
-          alt="Git Pet"
-          width="400"
-          height="120"
-        />
-      </a>
-    </td>
-  </tr>
-</table>
+<a href="https://github.com/AryanHamedani">
+  <img height="165" alt="Aryan Hamedani's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=AryanHamedani&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=ffffff&title_color=1d3a6b&icon_color=1d3a6b&text_color=1a2332" />
+  <img height="165" alt="Aryan Hamedani's most-used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AryanHamedani&layout=compact&hide_border=true&bg_color=ffffff&title_color=1d3a6b&text_color=1a2332&hide=html,css" />
+</a>
